@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="8212b5d7-d984-430d-ac17-78f5f8ee16a1" name="Changes" comment="Add tuned-without-SMOTE setting to separate effects of tuning and class balancing">
-      <change afterPath="$PROJECT_DIR$/src/features.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    <list default="true" id="8212b5d7-d984-430d-ac17-78f5f8ee16a1" name="Changes" comment="Add feature engineering module and original vs engineered feature comparison">
+      <change beforePath="$PROJECT_DIR$/notebooks/01_eda.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/notebooks/01_eda.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/notebooks/02_modelling.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/notebooks/02_modelling.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/03_fairness.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/notebooks/03_fairness.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -134,7 +134,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796974173410</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Add feature engineering module and original vs engineered feature comparison">
+      <option name="closed" value="true" />
+      <created>1796978128937</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796978128937</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -147,7 +155,8 @@
     <MESSAGE value="Add model evaluation: confusion matrices, ROC&#10;curves, metric comparison and feature importance&#10;&#10;Confusion matrices for all models in both experimental settings&#10;ROC curves for the tuned models&#10;Metric comparison chart (baseline vs tuned+SMOTE)&#10;Random Forest feature importance and Logistic Regression coefficients&#10;Classification report for the final model; tuned models saved with joblib" />
     <MESSAGE value="Add fairness analysis, per-group metrics and demographic feature ablation" />
     <MESSAGE value="Add tuned-without-SMOTE setting to separate effects of tuning and class balancing" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add tuned-without-SMOTE setting to separate effects of tuning and class balancing" />
+    <MESSAGE value="Add feature engineering module and original vs engineered feature comparison" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add feature engineering module and original vs engineered feature comparison" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
