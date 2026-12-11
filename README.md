@@ -13,7 +13,7 @@ Models: K-Nearest Neighbours, Logistic Regression and Random Forest.
 - `data/raw/` – original dataset
 - `data/processed/` – cleaned data
 - `notebooks/` – EDA and modelling notebooks
-- `src/` – reusable Python code
+- `src/` – feature engineering module (features.py)
 - `reports/figures/` – charts for the report
 - `models/` – saved models
 
